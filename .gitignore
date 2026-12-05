@@ -1,0 +1,18 @@
+/.hvigor/
+/.idea/
+**/build/
+**/oh_modules/
+/local.properties
+/signing.local.json
+*.hap
+*.app
+*.p12
+*.p7b
+*.cer
+Thumbs.db
+
+
+# The school requires the Word report as a separate submission.
+/*期末大作业报告.docx
+/docs/*.docx
+/.clang-format
